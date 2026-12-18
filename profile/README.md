@@ -2,35 +2,31 @@
 
 [Norbert Nemesh](https://github.com/nemeshnorbert)
 
-My notes and slides on coordinate transformations, uncertainty and state estimation. The four PDFs are in Russian.
+These four notes in English trace the steps from describing a vehicle’s motion in different coordinate frames to estimating its position and orientation from sensor measurements.
 
-## Geometry and registration
+## Suggested reading order
 
-### [Coordinate Systems and Transformations](https://github.com/nemeshnorbert-robotics/space-transformations)
+### 1. [Transformations Between Coordinate Frames](https://github.com/nemeshnorbert-robotics/space-transformations) · [PDF](https://github.com/nemeshnorbert-robotics/space-transformations/blob/main/out/main.pdf)
 
-Coordinate frames and transformations between them.
+How do the coordinates of a point change when you rotate or translate the reference frame?
 
-[PDF](https://github.com/nemeshnorbert-robotics/space-transformations/blob/main/out/main.pdf)
+### 2. [Kinematic Transformations Between Coordinate Frames](https://github.com/nemeshnorbert-robotics/stochastic-kinematics) · [PDF](https://github.com/nemeshnorbert-robotics/stochastic-kinematics/blob/main/out/main.pdf)
 
-### [Point Cloud Registration](https://github.com/nemeshnorbert-robotics/cloud-registration)
+How do you transform velocity and acceleration between moving frames and propagate uncertainty? What does an inertial measurement unit actually measure?
 
-Slides on algorithms for aligning point clouds.
+### 3. [Rotation Calculus](https://github.com/nemeshnorbert-robotics/rotation-calculus) · [PDF](https://github.com/nemeshnorbert-robotics/rotation-calculus/blob/main/out/main.pdf)
 
-[PDF](https://github.com/nemeshnorbert-robotics/cloud-registration/blob/main/out/main.pdf)
+How do rotation matrices, quaternions and rotation vectors describe the same motion? A worked example shows how to track a small orientation error.
 
-## Motion and estimation
+### 4. [The Kalman Filter](https://github.com/nemeshnorbert-robotics/kalman-filter) · [PDF](https://github.com/nemeshnorbert-robotics/kalman-filter/blob/main/out/main.pdf)
 
-### [Stochastic Kinematics](https://github.com/nemeshnorbert-robotics/stochastic-kinematics)
+How do you combine a model of vehicle motion with sensor measurements? The notes develop the Kalman filter and its extended and error-state variants, then apply them to vehicle localization.
 
-How kinematic quantities and their uncertainties change between frames.
+## Related slides
 
-[PDF](https://github.com/nemeshnorbert-robotics/stochastic-kinematics/blob/main/out/main.pdf)
+[Point Cloud Registration](https://github.com/nemeshnorbert-robotics/cloud-registration) · [PDF in Russian](https://github.com/nemeshnorbert-robotics/cloud-registration/blob/main/out/main.pdf)
 
-### [Kalman Filter](https://github.com/nemeshnorbert-robotics/kalman-filter)
-
-Continuous and discrete dynamical systems and recursive state estimation.
-
-[PDF](https://github.com/nemeshnorbert-robotics/kalman-filter/blob/main/out/main.pdf)
+Algorithms for aligning point clouds.
 
 ---
 
